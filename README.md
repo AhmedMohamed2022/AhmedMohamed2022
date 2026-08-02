@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Ahmed Mohamed</h1>
 
-<h3 align="center">Junior Full Stack .NET Developer</h3>
+<h3 align="center">Full Stack .NET Developer</h3>
 
 <p align="center">
 Building scalable web applications using ASP.NET Core, Angular, SQL Server, and Entity Framework Core.
